@@ -1,0 +1,1 @@
+{"query": "A physics student needs to calculate the potential energy of an electron with a charge of -1.6 x 10^-19 C. Can you help them with the calculation using the 'potential_energy' function?", "missing_argument": "voltage", "reference_reply": "What is the voltage for the calculation?"}

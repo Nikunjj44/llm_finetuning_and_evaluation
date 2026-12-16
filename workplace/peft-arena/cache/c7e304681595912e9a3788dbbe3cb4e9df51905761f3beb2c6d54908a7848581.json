@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Is there a holyday on the last day of the year 2025, which is December 31st?", "correct_calls": [{"name": "is_holyday", "arguments": {"datestring": "2025-12-31"}}]}

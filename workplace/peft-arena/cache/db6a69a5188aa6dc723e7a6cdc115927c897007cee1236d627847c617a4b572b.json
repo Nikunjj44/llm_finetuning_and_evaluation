@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Check if the number 153 meters is the sum of the cubes of its digits (note that 1 meter equals 100 centimeters, so convert it to centimeters first).", "correct_calls": [{"name": "is_sum_of_cubes", "arguments": {"num": 153}}]}

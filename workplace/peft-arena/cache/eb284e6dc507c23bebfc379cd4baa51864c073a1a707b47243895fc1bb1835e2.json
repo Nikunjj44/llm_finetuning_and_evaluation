@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I need a string that is 7 inches long, which is equivalent to 7 characters, and it should include both uppercase and lowercase letters.", "correct_calls": [{"name": "generate_random_string", "arguments": {"length": 7, "uppercase": true, "lowercase": true, "digits": false, "special_chars": false}}]}

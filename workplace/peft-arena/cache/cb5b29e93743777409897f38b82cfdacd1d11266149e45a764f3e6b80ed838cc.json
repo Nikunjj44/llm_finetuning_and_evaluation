@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I need information about the area around zip code 10001 in New York, which is equivalent to 10.01 kilometers.", "correct_calls": [{"name": "getlocationinfobyzipcode", "arguments": {"zipcode": "10001"}}]}

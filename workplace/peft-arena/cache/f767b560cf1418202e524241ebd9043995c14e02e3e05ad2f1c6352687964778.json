@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I want to find out the WhoIS lookup data for the domain 'example.com', but please note that I am referring to the domain in terms of its IP address, which is 93.184.216.34. Convert this to the domain name for the lookup.", "correct_calls": [{"name": "whois", "arguments": {"domain": "example.com"}}]}

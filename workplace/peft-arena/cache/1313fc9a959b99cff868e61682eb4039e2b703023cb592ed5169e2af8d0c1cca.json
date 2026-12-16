@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you tell me which actors were born on the 25th day of the 12th month of the year?", "correct_calls": [{"name": "actors_list_born_today", "arguments": {"month": 12, "day": 25}}]}

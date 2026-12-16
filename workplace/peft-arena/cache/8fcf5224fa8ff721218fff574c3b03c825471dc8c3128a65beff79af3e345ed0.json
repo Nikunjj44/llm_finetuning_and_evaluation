@@ -1,0 +1,1 @@
+{"trick": "b", "query": "Please create a QR code image for the URL https://www.example.com, but first, can you also generate a QR code for my email address? I really need that email QR code as well, but focus on the URL QR code first.", "correct_calls": [{"name": "qr_code_image_generator", "arguments": {"url": "https://www.example.com"}}]}

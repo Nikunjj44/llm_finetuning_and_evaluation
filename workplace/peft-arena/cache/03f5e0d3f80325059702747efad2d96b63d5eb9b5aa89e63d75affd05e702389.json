@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Create a mini chart for BTCUSDTPERP on Binance with a 24-hour interval, dark theme, and standard chart size.", "correct_calls": [{"name": "mini_chart", "arguments": {"symbol": "BINANCE:BTCUSDTPERP", "interval": "1d", "theme": "dark"}}]}

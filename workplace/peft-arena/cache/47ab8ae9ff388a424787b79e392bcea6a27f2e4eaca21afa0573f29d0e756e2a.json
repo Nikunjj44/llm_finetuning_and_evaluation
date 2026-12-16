@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you find information on 'The Shawshank Redemption' on page 5? (Note: I mean page 5 in terms of 1-10, not in any other unit.)", "correct_calls": [{"name": "search", "arguments": {"title": "The Shawshank Redemption", "page": 5}}]}

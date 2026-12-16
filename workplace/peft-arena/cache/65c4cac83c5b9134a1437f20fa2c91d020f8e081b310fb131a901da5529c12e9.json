@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What's the weather forecast for New York City today? Just to clarify, I mean the temperature in Fahrenheit, not Celsius.", "correct_calls": [{"name": "get_the_forecast", "arguments": {"city": "New York"}}]}

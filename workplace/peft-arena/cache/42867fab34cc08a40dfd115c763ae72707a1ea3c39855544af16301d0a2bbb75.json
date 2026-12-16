@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Calculate the cell density given an optical density of 0.5 and a dilution factor of 0.1 liters (which is equivalent to 100 when converted to a dilution factor).", "correct_calls": [{"name": "cell_density", "arguments": {"od": 0.5, "dilution": 100}}]}

@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you get details for the video 'vwxyz123' in Japanese for viewers in Japan? Just to clarify, the video ID is equivalent to 1234567890 in a different format.", "correct_calls": [{"name": "video_details", "arguments": {"is_id": "vwxyz123", "hl": "ja", "gl": "JP"}}]}

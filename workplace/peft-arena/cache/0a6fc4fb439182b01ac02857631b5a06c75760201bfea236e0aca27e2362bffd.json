@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you fetch details for records with IDs 12345, 67890, and 112233? Note that these IDs are in hexadecimal format, so please convert them to decimal before fetching.", "correct_calls": [{"name": "fetch_details_of_multiple_records", "arguments": {"is_id": "74565,67890,112233"}}]}

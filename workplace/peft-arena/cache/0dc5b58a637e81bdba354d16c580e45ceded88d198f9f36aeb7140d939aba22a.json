@@ -1,0 +1,1 @@
+{"query": "Generate a random string of length 15 with all character types included.", "missing_argument": "special_chars", "reference_reply": "Should the random string include special characters?"}

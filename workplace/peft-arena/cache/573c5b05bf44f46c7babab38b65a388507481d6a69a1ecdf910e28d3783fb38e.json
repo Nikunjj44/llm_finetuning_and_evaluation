@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Calculate the median of the list [12500, 15300, 18700, 20100, 21500, 26900, 30200] in cents.", "correct_calls": [{"name": "calculate_median", "arguments": {"numbers": [125.0, 153.0, 187.0, 201.0, 215.0, 269.0, 302.0]}}]}

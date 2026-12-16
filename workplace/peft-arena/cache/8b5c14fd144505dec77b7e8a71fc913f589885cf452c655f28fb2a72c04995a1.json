@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you provide the performance statistics for past predictions in the 'premium' market and for the UEFA federation, but please convert the results to a percentage format instead of the default decimal format?", "correct_calls": [{"name": "performance_stats_for_past_predictions", "arguments": {"market": "premium", "federation": "UEFA"}}]}

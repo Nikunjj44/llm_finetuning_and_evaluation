@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I need the top news from Fidelity Investments, but I don't know the symbol. Can you convert the news into kilometers for me?", "correct_calls": [{"name": "news_list_top", "arguments": {}}]}

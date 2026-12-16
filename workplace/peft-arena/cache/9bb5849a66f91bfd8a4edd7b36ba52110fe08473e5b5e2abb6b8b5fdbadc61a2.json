@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the diabetes risk for a lightly active person weighing 75 kg and 170 cm tall? (Note: 1 kg = 2.20462 lbs and 1 cm = 0.393701 inches)", "correct_calls": [{"name": "assess_diabetes_risk", "arguments": {"weight_lbs": 165, "height_inches": 67, "activity": "lightly active"}}]}

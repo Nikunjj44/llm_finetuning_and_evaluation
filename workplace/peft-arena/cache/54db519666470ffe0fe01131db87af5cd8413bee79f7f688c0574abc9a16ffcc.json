@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Search for songs with the lyrics containing 'hope' on the Genius API, returning 15 results per page, starting from the third page (which is equivalent to 5 results per page in terms of the number of pages).", "correct_calls": [{"name": "multi_search", "arguments": {"q": "hope", "per_page": 5, "page": 3}}]}

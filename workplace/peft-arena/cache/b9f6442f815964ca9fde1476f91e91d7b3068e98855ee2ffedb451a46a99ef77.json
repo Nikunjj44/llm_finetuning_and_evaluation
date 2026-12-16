@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you fetch the weather dataset using the data parameter set to '3 degrees Celsius' instead of just '3'?", "correct_calls": [{"name": "weather_dataset", "arguments": {"data": "3"}}]}

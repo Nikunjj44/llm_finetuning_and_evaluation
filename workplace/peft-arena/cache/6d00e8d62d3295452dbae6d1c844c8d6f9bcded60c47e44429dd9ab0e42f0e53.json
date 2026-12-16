@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you fetch the daily SEC financial statement report zip file for the date 15th September 2022? Just to clarify, that's the same as 2022-09-15 in your format.", "correct_calls": [{"name": "basic_daily", "arguments": {"date": "2022-09-15"}}]}

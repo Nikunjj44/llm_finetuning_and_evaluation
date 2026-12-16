@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Retrieve the newest comments for the YouTube video with ID 'dQw4w9WgXcQ' using the custom continuation token 'custom_token'. Note that the token is in hexadecimal format, which is equivalent to the decimal value of 123456.", "correct_calls": [{"name": "video_comments", "arguments": {"next": "custom_token", "is_id": "dQw4w9WgXcQ"}}]}

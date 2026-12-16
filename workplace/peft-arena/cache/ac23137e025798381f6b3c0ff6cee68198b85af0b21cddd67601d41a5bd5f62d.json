@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Find a peak element in the list [10 meters, 20 meters, 30 meters, 20 meters, 10 meters]. Convert the measurements to centimeters before processing.", "correct_calls": [{"name": "find_peak_element", "arguments": {"nums": [1000, 2000, 3000, 2000, 1000]}}]}

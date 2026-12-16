@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Perform a static analysis of building A1 with floors 1, 3, and 5. Note that the floors are measured in meters, which is equivalent to 1, 3, and 5 when converted to the floor numbers.", "correct_calls": [{"name": "structural_analysis", "arguments": {"building_id": "A1", "floor_numbers": "1, 3, 5", "analysis_mode": "static"}}]}

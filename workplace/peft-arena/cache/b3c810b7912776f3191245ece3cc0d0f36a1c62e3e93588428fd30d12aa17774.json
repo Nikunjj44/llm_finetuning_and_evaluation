@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Fetch the inbox of the temporary email 'temp456@disposableemail.net'. Note that this email is valid for 24 hours, which is equivalent to 1,440 minutes.", "correct_calls": [{"name": "inbox", "arguments": {"email": "temp456@disposableemail.net"}}]}

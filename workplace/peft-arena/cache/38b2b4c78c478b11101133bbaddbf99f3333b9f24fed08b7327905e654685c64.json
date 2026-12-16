@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Is the coordinate 40,712,800 millimeters N, 74,006,000 millimeters W water? (Note: 1 degree = 1,000,000 millimeters)", "correct_calls": [{"name": "is_a_coordinate_water", "arguments": {"longitude": -74.006, "latitude": 40.7128}}]}

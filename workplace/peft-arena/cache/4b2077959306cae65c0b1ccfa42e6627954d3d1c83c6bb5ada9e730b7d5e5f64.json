@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the top viewed music video by artists from Japan? Please provide the view count in thousands instead of the usual format.", "correct_calls": [{"name": "youtube_topviews_artist_nationality", "arguments": {"nationality": "Japanese"}}]}

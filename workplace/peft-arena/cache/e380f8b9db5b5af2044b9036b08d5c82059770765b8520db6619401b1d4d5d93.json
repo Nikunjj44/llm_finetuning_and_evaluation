@@ -1,0 +1,1 @@
+{"query": "Check if the string 'abcde' is a rotation of another string.", "missing_argument": "str2", "reference_reply": "What is the second string you want to compare?"}

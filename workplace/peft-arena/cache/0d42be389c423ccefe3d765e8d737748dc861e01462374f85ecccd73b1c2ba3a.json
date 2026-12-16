@@ -1,0 +1,1 @@
+{"query": "Calculate the quarterly dividend per share for a company that pays a total dividend but does not specify the number of outstanding shares.", "missing_argument": "num_shares", "reference_reply": "How many outstanding shares does the company have?"}

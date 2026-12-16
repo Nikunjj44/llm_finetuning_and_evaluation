@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Get 35 trending news articles related to the automotive sector. By the way, that's equivalent to 7 dozen articles if you're counting in dozens.", "correct_calls": [{"name": "news_v2_list_trending", "arguments": {"tag": "automotive", "count": 35}}]}

@@ -1,0 +1,1 @@
+{"query": "Calculate the definite integral of the function x^2 + 2x using the trapezoidal rule with 10000 subdivisions.", "missing_argument": "a", "reference_reply": "What is the lower limit of integration?"}

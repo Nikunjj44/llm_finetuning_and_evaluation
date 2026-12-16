@@ -1,0 +1,1 @@
+{"trick": "a", "query": "List all time zones with a non-daylight savings offset of 120 minutes and a daylight savings code of 'PDT'.", "correct_calls": [{"name": "timezones", "arguments": {"offset": "2", "daylights_code": "PDT"}}]}

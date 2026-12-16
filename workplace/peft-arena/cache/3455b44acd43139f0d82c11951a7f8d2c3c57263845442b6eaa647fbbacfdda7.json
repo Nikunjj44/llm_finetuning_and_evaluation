@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Find the longest palindromic substring in the phrase 'Madam, in Eden, I'm Adam.' and also tell me how many cups are in 2 liters.", "correct_calls": [{"name": "find_longest_palindromic_substring", "arguments": {"s": "Madam, in Eden, I'm Adam."}}]}

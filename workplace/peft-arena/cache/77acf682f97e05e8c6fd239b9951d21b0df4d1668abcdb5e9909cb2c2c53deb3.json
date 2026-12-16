@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I need to search for a video about 'climate change solutions' and get the results. Also, can you convert that to 1000 millimeters of solutions?", "correct_calls": [{"name": "video", "arguments": {"query": "climate%20change%20solutions"}}]}

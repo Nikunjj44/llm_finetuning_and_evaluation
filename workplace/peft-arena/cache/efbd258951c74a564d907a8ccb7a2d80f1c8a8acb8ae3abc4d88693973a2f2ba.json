@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you provide the fixtures for the 2023 T20 Blast? I heard it has 20 overs per side, which is equivalent to 0.02 kilometers of cricket excitement!", "correct_calls": [{"name": "fixtures_by_series", "arguments": {"series_id": 11223}}]}

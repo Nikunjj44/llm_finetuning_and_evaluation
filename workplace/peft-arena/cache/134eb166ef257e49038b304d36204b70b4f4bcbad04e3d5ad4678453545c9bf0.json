@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What are the running costs for the residential property with listing ID 123456 in London? Please provide the costs in euros instead of pounds, as I need to convert them from GBP to EUR.", "correct_calls": [{"name": "properties_get_running_costs", "arguments": {"listing_id": 123456, "category": "residential", "section": "to-rent"}}]}

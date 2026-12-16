@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Retrieve the list of daily match results for ice hockey games on 15 September 2023, which is equivalent to 15/09/2023 in your format.", "correct_calls": [{"name": "daily_match_list_results", "arguments": {"date": "15/09/2023"}}]}

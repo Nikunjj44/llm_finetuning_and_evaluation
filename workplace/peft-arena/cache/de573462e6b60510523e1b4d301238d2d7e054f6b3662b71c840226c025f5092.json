@@ -1,0 +1,1 @@
+{"query": "Compute the area under the curve of the function '3x^2 + 2x - 1' from x=0 to x=3 using a method.", "missing_argument": "method", "reference_reply": "Which method of numerical integration would you like to use: trapezoid or simpson?"}

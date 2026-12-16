@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Please provide the media information for the baseball team with ID '2000' in terms of thousands (which would be 2).", "correct_calls": [{"name": "teammedia", "arguments": {"is_id": 2000}}]}

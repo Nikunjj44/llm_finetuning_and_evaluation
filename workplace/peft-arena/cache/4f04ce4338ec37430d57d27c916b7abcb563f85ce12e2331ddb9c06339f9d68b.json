@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the carbon footprint of a 500000 meter national train journey? (Note: 1 kilometer = 1000 meters)", "correct_calls": [{"name": "carbonfootprintfrompublictransit", "arguments": {"distance": "500", "type": "NationalTrain"}}]}

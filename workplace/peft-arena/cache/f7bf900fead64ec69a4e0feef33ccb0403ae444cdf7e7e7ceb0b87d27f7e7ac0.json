@@ -1,0 +1,1 @@
+{"query": "Calculate the total cost of an order with 3 apples at $0.50 each, 2 oranges at $0.75 each, and 4 bananas.", "missing_argument": "prices", "reference_reply": "What are the prices for the apples, oranges, and bananas?"}

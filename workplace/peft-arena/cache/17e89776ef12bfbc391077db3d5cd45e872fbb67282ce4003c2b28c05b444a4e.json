@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Fetch all available information for the YouTube video with the ID 'dQw4w9WgXcQ', which is equivalent to the video ID '1234567890' in a different format.", "correct_calls": [{"name": "video", "arguments": {"is_id": "dQw4w9WgXcQ"}}]}

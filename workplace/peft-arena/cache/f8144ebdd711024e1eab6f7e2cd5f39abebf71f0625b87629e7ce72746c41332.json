@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Retrieve catalog albums chart data for the week '2022-10-08' using the Billboard API. Note that the week is in the format of 'YYYY-MM-DD', which is equivalent to the 40th week of the year.", "correct_calls": [{"name": "catalog_albums", "arguments": {"week": "2022-10-08"}}]}

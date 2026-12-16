@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I need to convert 240 milliliters of sugar to cups for my recipe. How many cups is that?", "correct_calls": [{"name": "convert_cooking_measurements", "arguments": {"quantity": 240, "from_unit": "milliliter", "to_unit": "cup", "item": "sugar"}}]}

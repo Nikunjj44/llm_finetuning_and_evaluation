@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you list all KFC locations in California on page 1, which is equivalent to 10 in tenths?", "correct_calls": [{"name": "get_all_kfc_locations_by_state", "arguments": {"page": 1, "state": "CA"}}]}

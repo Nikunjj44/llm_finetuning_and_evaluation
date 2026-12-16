@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Get option data for AAPL stock with an expiration date of 2023-06-01, which is equivalent to 1685520000 in UNIX timestamp format.", "correct_calls": [{"name": "options_stock", "arguments": {"symbol": "AAPL", "expiration": "1685520000"}}]}

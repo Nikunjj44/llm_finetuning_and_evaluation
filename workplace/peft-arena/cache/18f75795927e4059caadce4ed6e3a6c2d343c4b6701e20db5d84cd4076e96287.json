@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Get recent arrests from the Maricopa County Sheriff's Office in Arizona, including the second page of results. Note that I want the results in kilometers, so please convert the page number from miles to kilometers (1 mile = 1.60934 kilometers).", "correct_calls": [{"name": "recent", "arguments": {"source_id": "az-mcso", "page": 2}}]}

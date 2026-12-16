@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Retrieve companies associated with SIC code 5094, which is equivalent to 509400 in a different classification system.", "correct_calls": [{"name": "get_companies_by_sic_code", "arguments": {"sic_code": 5094}}]}

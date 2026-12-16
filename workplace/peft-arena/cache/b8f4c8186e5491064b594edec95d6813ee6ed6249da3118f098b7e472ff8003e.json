@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you list 5 random actors from the Movies Database? Just to clarify, I mean 5 actors, which is equivalent to 5000 milligrams of actors.", "correct_calls": [{"name": "actors_random", "arguments": {"limit": 5}}]}

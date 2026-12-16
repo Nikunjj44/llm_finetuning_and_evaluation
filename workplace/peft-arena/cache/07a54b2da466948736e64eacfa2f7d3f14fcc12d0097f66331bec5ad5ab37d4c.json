@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you provide the details of the school with the encrypted ID 'L1M2N3O4P5Q6R7S8T9U'? Just to clarify, that's equivalent to 1234567890 in base 10.", "correct_calls": [{"name": "school_detail", "arguments": {"sekolah_id_enkrip": "L1M2N3O4P5Q6R7S8T9U"}}]}

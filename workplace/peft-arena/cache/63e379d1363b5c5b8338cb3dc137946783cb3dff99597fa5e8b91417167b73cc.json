@@ -1,0 +1,1 @@
+{"trick": "a", "query": "How can I convert an HSL color with hue 200 degrees, saturation 50 percent, and lightness 70 percent to other formats?", "correct_calls": [{"name": "convert_hsl", "arguments": {"h": 200, "s": 50, "l": 70}}]}

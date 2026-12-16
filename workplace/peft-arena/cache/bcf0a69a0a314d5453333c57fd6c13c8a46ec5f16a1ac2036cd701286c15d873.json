@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Predict the change in forest area in 'Siberian Taiga' over the next 10 years, excluding the impact of human activities. Note that I mean 10 decades, which is 100 years.", "correct_calls": [{"name": "predict_forest_area", "arguments": {"location": "Siberian Taiga", "num_years": 100, "include_humans": false}}]}

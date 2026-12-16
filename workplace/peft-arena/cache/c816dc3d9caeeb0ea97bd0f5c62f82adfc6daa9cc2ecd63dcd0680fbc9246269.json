@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the return on an investment of 500000 cents at an annual interest rate of 3% over 5 years?", "correct_calls": [{"name": "calculate_investment_return", "arguments": {"initial_amount": 5000, "interest_rate": 0.03, "num_years": 5}}]}

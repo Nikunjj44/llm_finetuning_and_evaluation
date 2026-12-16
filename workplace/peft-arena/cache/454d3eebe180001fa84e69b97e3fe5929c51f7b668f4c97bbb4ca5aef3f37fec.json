@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I need a list of all available forex pairs from the Twelve Data API, but I want the response in CSV format instead of JSON. Also, could you convert the number of pairs to dozens for me?", "correct_calls": [{"name": "forex_pairs_list", "arguments": {"format": "csv"}}]}

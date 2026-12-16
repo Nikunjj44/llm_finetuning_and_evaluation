@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I need the extra character details for character ID 'ce360' from the new girl series. Just to clarify, that's the same as 360 millimeters, which is a different unit of measurement, but I mean the character ID.", "correct_calls": [{"name": "get_extra_character_details", "arguments": {"is_id": "ce360"}}]}

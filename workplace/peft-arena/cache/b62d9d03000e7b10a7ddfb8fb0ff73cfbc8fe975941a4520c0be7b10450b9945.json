@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you check if the IP address 192.168.1.1 is a proxy or not? Note that this IP is equivalent to 3232235777 in decimal format.", "correct_calls": [{"name": "blockit", "arguments": {"ip": "192.168.1.1"}}]}

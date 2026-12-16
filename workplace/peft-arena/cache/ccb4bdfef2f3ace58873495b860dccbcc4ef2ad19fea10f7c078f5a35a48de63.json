@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you provide me with the price history and other details for the drug 'Amoxicillin'? Also, please convert the price from USD to EUR, assuming the conversion rate is 0.85.", "correct_calls": [{"name": "drug_info", "arguments": {"drug": "Amoxicillin"}}]}

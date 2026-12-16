@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the area of a circle with a radius equal to the Euclidean distance between the points (2.5, 3.5) and (7.8, 9.2) in centimeters? (Note: 1 unit in the distance calculation is equal to 100 centimeters.)", "correct_calls": [{"name": "circle_area", "arguments": {"radius": "euclidean_distance(point_a=(2.5, 3.5), point_b=(7.8, 9.2)) / 100"}}]}

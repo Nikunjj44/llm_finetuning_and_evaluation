@@ -1,0 +1,1 @@
+{"trick": "a", "query": "How much will an investment of 400000 cents grow to at a 5.25% annual rate over 4 years, compounded semi-annually? (Note: 1 dollar = 100 cents)", "correct_calls": [{"name": "compound_interest", "arguments": {"principal": 4000, "rate": 0.0525, "time": 4, "n": 2}}]}

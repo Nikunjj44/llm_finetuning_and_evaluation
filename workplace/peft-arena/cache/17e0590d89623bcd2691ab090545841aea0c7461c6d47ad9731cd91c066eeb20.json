@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the angle between the hour and minute hands at 9 hours and 45 minutes? (Note: 9 hours is equivalent to 540 minutes)", "correct_calls": [{"name": "calculate_angle", "arguments": {"hour": 9, "minute": 45}}]}

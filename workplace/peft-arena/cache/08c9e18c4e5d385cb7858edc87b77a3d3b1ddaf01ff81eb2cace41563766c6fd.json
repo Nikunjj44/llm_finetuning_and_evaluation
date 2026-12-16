@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the standard deviation of the data set: 1 meter, 2 meters, 3 meters, 4 meters, 5 meters? (Note: convert to centimeters before calculating.)", "correct_calls": [{"name": "calculate_standard_deviation", "arguments": {"numbers": [100, 200, 300, 400, 500]}}]}

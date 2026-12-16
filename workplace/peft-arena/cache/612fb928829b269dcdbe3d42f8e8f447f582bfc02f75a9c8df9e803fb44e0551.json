@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What races are scheduled for the upcoming Saturday, which is in 5 days from now?", "correct_calls": [{"name": "racecards", "arguments": {"date": "2023-11-11"}}]}

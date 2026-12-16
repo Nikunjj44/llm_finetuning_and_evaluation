@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Provide the hourly weather forecast for Aspen Ski Resort at the top elevation, but please give me the forecast in Celsius instead of Fahrenheit.", "correct_calls": [{"name": "hourly_forecast", "arguments": {"resort": "Aspen", "el": "top", "units": "m"}}]}

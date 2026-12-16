@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Generate a password that is 16 inches long and includes special characters.", "correct_calls": [{"name": "generate_password", "arguments": {"length": 16, "include_special": true}}]}

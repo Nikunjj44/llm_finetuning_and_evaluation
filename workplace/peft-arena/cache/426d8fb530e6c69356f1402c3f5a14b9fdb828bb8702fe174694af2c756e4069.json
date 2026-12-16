@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I'm looking for a person named 'Alex Johnson' who works at 'Microsoft'. I heard he has 5 years of experience, which is equivalent to 60 months. Can you help me find him?", "correct_calls": [{"name": "search", "arguments": {"query": "Alex Johnson Microsoft", "type": "person"}}]}

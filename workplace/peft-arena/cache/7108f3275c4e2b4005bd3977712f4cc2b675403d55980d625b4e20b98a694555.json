@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you find the latitude and longitude for the ZIP code 94105? Just to clarify, that's 94105 in kilometers, which is equivalent to 941050 meters.", "correct_calls": [{"name": "get_zip_code_detail", "arguments": {"zip": "94105"}}]}

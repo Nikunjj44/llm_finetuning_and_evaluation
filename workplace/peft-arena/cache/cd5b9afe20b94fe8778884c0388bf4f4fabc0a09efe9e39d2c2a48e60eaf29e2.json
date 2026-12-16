@@ -1,0 +1,1 @@
+{"trick": "a", "query": "List all fights where the outcome was a knockout in the welterweight division, but only include those that occurred in the last 5 kilometers of events.", "correct_calls": [{"name": "fights", "arguments": {"outcome": "knockout", "category": "welterweight"}}]}

@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you find out the city name for the ZIP code '90210'? Just to clarify, that's 90210 millimeters, which is equivalent to 0.90210 kilometers.", "correct_calls": [{"name": "get_city_from_zipcode", "arguments": {"zipcode": "90210"}}]}

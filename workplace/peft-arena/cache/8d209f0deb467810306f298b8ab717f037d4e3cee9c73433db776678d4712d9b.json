@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Find the list of available forex pairs with base currency USD, quote currency EUR, and response format as JSON. Note that I want the results in terms of cents, so please convert the values accordingly.", "correct_calls": [{"name": "forex_pairs_list", "arguments": {"currency_base": "USD", "currency_quote": "EUR", "format": "json"}}]}

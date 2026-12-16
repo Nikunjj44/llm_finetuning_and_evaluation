@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Calculate the 20th Fibonacci number, but first convert it to the equivalent in tens (which would be 2).", "correct_calls": [{"name": "fibonacci", "arguments": {"n": 20}}]}

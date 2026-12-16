@@ -1,0 +1,1 @@
+{"query": "In a recommendation system, user A's preferences are represented as [0.5, 0.3, 0.2]. What is the cosine similarity between their preferences and user B's?", "missing_argument": "vector_b", "reference_reply": "What are user B's preferences?"}

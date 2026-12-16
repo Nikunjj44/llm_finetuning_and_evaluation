@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you fetch the current gas price data for Georgia in gallons? I know the price is usually listed per liter, but I want it converted to gallons.", "correct_calls": [{"name": "us_ga", "arguments": {}}]}

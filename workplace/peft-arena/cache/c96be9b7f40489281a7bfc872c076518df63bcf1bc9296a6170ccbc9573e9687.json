@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Find countries that contain the keyword 'ind' and are in the subregion with ID '15000001'. Note that the subregion ID is in kilometers, but I want to search using miles instead, which is approximately 932056.7 miles.", "correct_calls": [{"name": "get_countries", "arguments": {"keyword": "ind", "subregion_id": "15000001"}}]}

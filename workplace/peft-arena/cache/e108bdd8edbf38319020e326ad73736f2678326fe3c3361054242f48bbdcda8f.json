@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What are the streaming sources available in Australia for free content? Please provide the information in terms of hours, as I need to know the free content available for 24 hours.", "correct_calls": [{"name": "sources", "arguments": {"regions": "AU", "types": "free"}}]}

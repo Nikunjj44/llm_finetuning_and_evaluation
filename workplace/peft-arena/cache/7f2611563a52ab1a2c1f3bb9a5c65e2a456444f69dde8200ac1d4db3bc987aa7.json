@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you get the completed ICOs from the finance category? Just to clarify, when I say 'completed', I mean those that have finished in the last 30 days, as I believe that's what you mean by 'completed'.", "correct_calls": [{"name": "get_ico_calendar", "arguments": {"tabname": "completed", "category": "ico_cat_finance"}}]}

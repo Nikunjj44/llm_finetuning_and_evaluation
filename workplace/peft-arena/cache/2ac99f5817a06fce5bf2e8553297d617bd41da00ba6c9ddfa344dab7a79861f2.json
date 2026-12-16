@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Find missing ranges between 10 miles and 50 miles in a list of distances [15, 20, 35, 40] (note: 1 mile = 1.60934 kilometers).", "correct_calls": [{"name": "find_missing_ranges", "arguments": {"nums": [15, 20, 35, 40], "lower": 10, "upper": 50}}]}

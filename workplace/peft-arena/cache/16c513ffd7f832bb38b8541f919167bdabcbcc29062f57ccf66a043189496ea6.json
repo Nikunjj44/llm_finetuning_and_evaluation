@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you check if the LinkedIn profile at https://www.linkedin.com/in/johndoe is open? Just to clarify, that's the same as checking if it's open in terms of 100 centimeters, which is 1 meter.", "correct_calls": [{"name": "get_open_profile_status", "arguments": {"linkedin_url": "https://www.linkedin.com/in/johndoe"}}]}

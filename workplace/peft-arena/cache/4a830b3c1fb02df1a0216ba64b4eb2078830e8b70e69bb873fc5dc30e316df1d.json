@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Can you check the chat restrictions for the Twitch channel 'esports_central'? Also, please note that I want to see the restrictions for the next 5 hours, which is equivalent to 300 minutes.", "correct_calls": [{"name": "get_chat_restrictions", "arguments": {"channel": "esports_central"}}]}

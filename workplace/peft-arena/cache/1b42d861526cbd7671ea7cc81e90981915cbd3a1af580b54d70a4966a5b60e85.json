@@ -1,0 +1,1 @@
+{"trick": "a", "query": "I want the latest NBA articles, but only those from bleacher-report and espn. Can you also limit the number of articles to 5 yards?", "correct_calls": [{"name": "get_all_latest_nba_articles", "arguments": {"source": "bleacher-report,espn", "limit": "10"}}]}

@@ -1,0 +1,1 @@
+{"trick": "a", "query": "What is the height of Mount Everest's peak in feet? Please convert it to meters as well.", "correct_calls": [{"name": "get_elevation", "arguments": {"lat": 27.986051, "lng": 86.922625}}]}

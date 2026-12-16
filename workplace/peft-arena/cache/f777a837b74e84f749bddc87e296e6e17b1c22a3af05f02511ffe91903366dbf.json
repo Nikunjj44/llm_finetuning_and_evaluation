@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Download information for the YouTube video with ID 'abc123' specifying the country code as 'US'. Note that the country code is in a different format, so please convert 'US' to its numeric equivalent, which is '840'.", "correct_calls": [{"name": "download_stream", "arguments": {"is_id": "abc123", "cgeo": "US"}}]}

@@ -1,0 +1,1 @@
+{"trick": "a", "query": "Calculate the density of a gold bar that weighs 1 kilogram and has a volume of 51800 cubic millimeters (which is equivalent to 51.8 cubic centimeters).", "correct_calls": [{"name": "density", "arguments": {"mass": 1000, "volume": 51.8}}]}
