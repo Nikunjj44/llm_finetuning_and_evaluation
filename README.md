@@ -114,5 +114,9 @@ xLAM 60k
 
 ---
 
+## Planned Architecture Diagram
+
+<img width="662" height="567" alt="image" src="https://github.com/user-attachments/assets/56438ae5-10ad-4f53-8242-9214d685ce25" />
+
 
 **NOTE:** The project is currently WIP and I will update the repository as progress made. Onwards and upwards.
